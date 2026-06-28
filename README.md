@@ -1,2 +1,4 @@
 # L
-L is a programming language for the sucessor of the idea of the Lumen, but it has more complex capabilities meaning it can be both a programming language and a CSS preprocessor
+L is a programming language.
+
+L is gonna be redesign this summer, to not included any standard library, which means theres no OS calls.
